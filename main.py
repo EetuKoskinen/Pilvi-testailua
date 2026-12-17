@@ -17,7 +17,7 @@ def api_kirjat():
         ).fetchall()
     return jsonify([{"nimi": n, "kirjailija": k, "vuosi": v} for n, k, v in rivit])
 
-
+@app.get("/")
 def etusivu():
     with yhteys() as conn:
         rivit = conn.execute(
