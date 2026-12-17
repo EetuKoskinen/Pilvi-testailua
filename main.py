@@ -2,8 +2,7 @@ import os
 import psycopg
 from flask import Flask, request, redirect, jsonify
 from markupsafe import escape
-import tkinter as tk
-from tkinter import ttk
+
 
 app = Flask(__name__)
 
